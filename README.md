@@ -6,7 +6,7 @@ An interactive data analytics and forecasting dashboard that predicts future sol
 
 🚀 Live Demo
 
-👉 https://your-streamlit-link-here
+👉 https://solar-power-forecast.streamlit.app/
 
 ⸻
 
@@ -93,15 +93,10 @@ Displays predicted values along with uncertainty intervals.
 
 ▶️ Run Locally
 
-1. Clone the repository
-    git clone <repo-link>
-    cd solar-energy-forecast
-    
-2. Install dependencies
-    pip install -r requirements.txt
-
-3. Run the app
-    streamlit run forecast.py
+1. git clone https://github.com/harika-kanduri/solar-power-forecast.git
+2. cd solar-power-forecast
+3. pip install -r requirements.txt
+4. streamlit run forecast.py
 
 📌 Dataset
 • Solar plant generation data (sample dataset – 2020)
